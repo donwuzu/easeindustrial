@@ -27,7 +27,7 @@
     <link rel="stylesheet" href="assets/css/style2.css">
 
     <title>{{ env('APP_NAME') }}</title>
-    <link rel="icon" href="logo.png" type="image/gif" sizes="15x15">
+    <link rel="icon" href="logo.svg" type="image/svg+xml" sizes="any">
 </head>
 
 <body class="bg-dark-5 tt-magic-cursor">
@@ -64,7 +64,7 @@
             <div class="menu-close-btn"><i class="bi bi-x-lg"></i></div>
             <div class="mobile-logo-area d-flex justify-content-start align-items-center">
                 <div class="header-logo">
-                    <a href=""><img alt="image" class="" src="logo.png" width="100" height="50"></a>
+                    <a href=""><img alt="image" class="" src="logo.svg" width="100" height="50"></a>
                 </div>
             </div>
             <div class="sidebar-menu-area">
@@ -94,7 +94,7 @@
 
                         </ul>
                     </li>
-                    <li class="menu-item"><a href="https://shop.automationeye.com">E-shop</a></li>
+                    <li class="menu-item"><a href="/services">Products</a></li>
 
                     <li class="menu-item"><a href="/services#training">Engineering safety</a></li>
                     <li class="menu-item"><a href="/contact">Contact us</a></li>
@@ -106,7 +106,7 @@
     <div class="main-container">
         <div class="sidebar-wrapper">
             <div class="header-logo">
-                <a href="/"><img alt="image" class="" src="logo.png" width="100" height="50"></a>
+                <a href="/"><img alt="image" class="" src="logo.svg" width="100" height="50"></a>
             </div>
             <div class="sidebar-button mobile-menu-btn">
                 <span></span>
@@ -118,7 +118,7 @@
         <div class="main-content">
             <header class="header5 d-lg-none d-flex">
                 <div class="header-logo">
-                    <a href=""><img alt="image" class="" src="logo.png" width="100" height="50"></a>
+                    <a href=""><img alt="image" class="" src="logo.svg" width="100" height="50"></a>
                 </div>
                 <div class="sidebar-button mobile-menu-btn2">
                     <span></span>
@@ -132,7 +132,7 @@
                     <div class="col-lg-12">
                         <div class="footer-top-content">
                             <div class="footer-logo">
-                                <a href="/"><img class="img-fluid" src="logo.png" width="100" height="50" alt></a>
+                                <a href="/"><img class="img-fluid" src="logo.svg" width="100" height="50" alt></a>
                             </div>
                             <div class="footer-contect">
                                 <div class="icon">
@@ -197,16 +197,15 @@
                     <div class="col-lg-12">
                         <div class="footer-btn-content">
                             <div class="copyright-area">
-                                <p>©Copyright 2025 <a href="#">Automationeye</a> | Design By <a
-                                        href="https://www.automationeye.com/">Automation eye</a></p>
+                                <p>©Copyright 2026 <a href="/">Ease Industrial</a></p>
                             </div>
                             <div class="footer-social">
                                 <ul>
-                                    <li><a href="https://www.fb.com/automationeye/"><i class="bx bxl-facebook"></i></a></li>
+                                    <li><a href="#"><i class="bx bxl-facebook"></i></a></li>
                                    
-                                    <li><a href="https://www.linkedin.com/company/automationhub/"><i class="bx bxl-linkedin"></i></a>
+                                    <li><a href="#"><i class="bx bxl-linkedin"></i></a>
                                     </li>
-                                    <li><a href="https://www.instagram.com/automationeye/"><i class="bx bxl-instagram"></i></a></li>
+                                    <li><a href="#"><i class="bx bxl-instagram"></i></a></li>
                                 </ul>
                             </div>
                         </div>

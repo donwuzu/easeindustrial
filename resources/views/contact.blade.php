@@ -33,22 +33,10 @@
                                     <i class="far fa-envelope"></i>
                                 </div>
                                 <div class="info">
-                                    <a
-                                        href="https://demo-egenslab.b-cdn.net/cdn-cgi/l/email-protection#e8c881868e87a88d90898598848dc68b8785"><span
-                                            class="__cf_email__"
-                                            data-cfemail="92fbfcf4fdd2f7eaf3ffe2fef7bcf1fdff">info@automationeye.com</span></a>
-                                    <a
-                                        href="https://demo-egenslab.b-cdn.net/cdn-cgi/l/email-protection#7e5e171018113e0d0b0e0e110c0a501d1113"><span
-                                            class="__cf_email__"
-                                            data-cfemail="670e09010827141217170815134904080a">recruitment@automationeye.com</span></a>
-                                            <a
-                                        href="https://demo-egenslab.b-cdn.net/cdn-cgi/l/email-protection#7e5e171018113e0d0b0e0e110c0a501d1113"><span
-                                            class="__cf_email__"
-                                            data-cfemail="670e09010827141217170815134904080a">service@automationeye.com</span></a>
-                                            <a
-                                        href="https://demo-egenslab.b-cdn.net/cdn-cgi/l/email-protection#7e5e171018113e0d0b0e0e110c0a501d1113"><span
-                                            class="__cf_email__"
-                                            data-cfemail="670e09010827141217170815134904080a">training@automationeye.com</span></a>
+                                    <a href="mailto:info@easeindustrial.com">info@easeindustrial.com</a>
+                                    <a href="mailto:recruitment@easeindustrial.com">recruitment@easeindustrial.com</a>
+                                            <a href="mailto:service@easeindustrial.com">service@easeindustrial.com</a>
+                                            <a href="mailto:training@easeindustrial.com">training@easeindustrial.com</a>
                                         </div>
                             </div>
                         </div>
@@ -57,10 +45,10 @@
                             
                             <div class="blog-widget-body">
                                 <ul class="follow-list d-flex flex-row align-items-start gap-4">
-                                    <li><a href="https://www.fb.com/automationeye/"><i class="bx bxl-facebook"></i></a></li>
+                                    <li><a href="#"><i class="bx bxl-facebook"></i></a></li>
 
-                                    <li><a href="https://www.instagram.com/automationeye/"><i class="bx bxl-instagram"></i></a></li>
-                                    <li><a href="https://www.linkedin.com/company/automationhub/"><i class="bx bxl-linkedin"></i></a></li>
+                                    <li><a href="#"><i class="bx bxl-instagram"></i></a></li>
+                                    <li><a href="#"><i class="bx bxl-linkedin"></i></a></li>
                                 </ul>
                             </div>
                         </div>

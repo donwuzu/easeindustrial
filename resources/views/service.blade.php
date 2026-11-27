@@ -32,7 +32,7 @@
                                 machines to their optimum operating
                                 states as quickly as possible. This is
                                 true for all industries that We as
-                                Automation Eye Limited, partner with,
+                                Ease Industrial, partner with,
                                 including Food and Beverage, Oil and
                                 Gas, Processing and Packaging,
                                 Pharmaceutical Industries, Cement
@@ -84,12 +84,12 @@
                                 quality of product or error that would otherwise be there if the machines were
                                 manually run. We acknowledge that there is a gap of knowledge that needs to
                                 be closed when it comes to the human resources needed to run the machines.
-                                Automation Eye Limited closes this gap by offering Industrial Automation
+                                Ease Industrial closes this gap by offering Industrial Automation
                                 Training to electrical engineers, maintenance engineers, production managers,
                                 machine operators and even plant managers to grant them requisite
                                 knowledge on how to run automated machines effectively. It helps to reduce
                                 machine downtime during troubleshooting especially for fast moving and time
-                                sensitive products.As Automation Eye Limited, we acknowledge that if this gap is closed,
+                                sensitive products.As Ease Industrial, we acknowledge that if this gap is closed,
                                 then a factory can run even more effectively. It is our Mandate to offer
                                 this solution to all our customers. We Train Industrial Automation from
                                 beginner level to intermediate and advanced levels. Our Training Focus
@@ -138,7 +138,7 @@
                                 replace worn out or broken machine components, be it electrical,
                                 mechanical or automation hardware. The lack of access to such
                                 spares can lead to the crippling of production and the potential
-                                loss of product or great customer relationships. Automation Eye
+                                loss of product or great customer relationships. Ease Industrial
                                 Limited has partnerships with all major OEMs all around the
                                 world and Global logistics companies to ensure that we can
                                 quickly and efficiently deliver Any needed spare parts to our
@@ -185,7 +185,7 @@
                                 Drives and Motors and other electrical parts can be
                                 quite costly. We acknowledge this dilemma of either
                                 repairing the broken part or buying a new one all
-                                together. Automation Eye Limited has trained
+                                together. Ease Industrial has trained
                                 Repair Engineers that have vast experience in
                                 repairing all electrical parts, from PLCs, to HMIs, to
                                 VFDs, to motors and to Pneumatic and Hydraulic
@@ -233,7 +233,7 @@
                                 replace worn out or broken machine components, be it electrical,
                                 mechanical or automation hardware. The lack of access to such
                                 spares can lead to the crippling of production and the potential
-                                loss of product or great customer relationships. Automation Eye
+                                loss of product or great customer relationships. Ease Industrial
                                 Limited has partnerships with all major OEMs all around the
                                 world and Global logistics companies to ensure that we can
                                 quickly and efficiently deliver Any needed spare parts to our
@@ -320,7 +320,7 @@
                             <p> For any Manufacturing Company, Safety is a Key player to
                                 the daily running of its processes, ensuring no injuries or
                                 fatalities and creating a safe environment for all employees
-                                to work in. As Automation Eye Limited, we understand this
+                                to work in. As Ease Industrial, we understand this
                                 need and we have partnered with our Global stakeholders
                                 to provide Environmental, Occupational Health and Safety
                                 Solutions to all our interested partners. Our consultancy
@@ -388,7 +388,7 @@
                                 Robots taking over the production lines. We are also experiencing
                                 technologies in breakdown reporting with highly advanced SCADA
                                 Systems allowing real time running and maintenance of industrial
-                                machines from anywhere around the world. As Automation Eye Limited,
+                                machines from anywhere around the world. As Ease Industrial,
                                 we are at the lead in this to ensure that our partners have Solutions that
                                 bring Industrial Revelation to their production floor. We provide software
                                 solutions to ensure spare parts management in engineering stores,
@@ -472,7 +472,7 @@
                         <div class="services-content">
                             <h3><a href=""> Websites and Apps Development</a></h3>
                             <p>
-                                Automation Eye Limited also offers
+                                Ease Industrial also offers
                                 our partners customised solutions in
                                 developing their websites and
                                 applications. From concept

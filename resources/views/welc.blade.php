@@ -86,7 +86,7 @@
                         <div class="section-title-4">
                             <span>VISION</span>
                             <h2>Ensure Superlative <span>Support</span> with Technology.</h2>
-                            <p>Automation Eye Limited is a global technology company committed to providing
+                            <p>Ease Industrial is a global technology company committed to providing
                                 comprehensive solutions across various engineering and technological domains. With a
                                 focus on excellence, innovation, and community building, we aim to be a leader in the
                                 industry. Our diverse range of services includes:</p>

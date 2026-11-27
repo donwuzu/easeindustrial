@@ -25,7 +25,7 @@
     <link rel="stylesheet" href="assets/css/style2.css">
 
     <title>{{ env('APP_NAME') }}</title>
-    <link rel="icon" href="logo.png" type="image/gif" sizes="20x20">
+    <link rel="icon" href="logo.svg" type="image/svg+xml" sizes="any">
 </head>
 
 <body class="home-dark  tt-magic-cursor">
@@ -60,12 +60,12 @@
 
     <header class="header-area2 style-2">
         <div class="header-logo">
-            <a href="index.html"><img alt="image" class="" src="logo.png" width="50" height="50"></a>
+            <a href="index.html"><img alt="image" class="" src="logo.svg" width="50" height="50"></a>
         </div>
         <div class="main-menu">
             <div class="mobile-logo-area d-lg-none d-flex justify-content-between align-items-center">
                 <div class="mobile-logo-wrap">
-                    <a href="index.html"><img alt="image" src="logo.png" width="100" height="100"></a>
+                    <a href="index.html"><img alt="image" src="logo.svg" width="100" height="100"></a>
                 </div>
             </div>
             <ul class="menu-list">
@@ -90,7 +90,7 @@
                        
                     </ul>
                 </li>
-                <li><a href="https://shop.automationeye.com">E-shop</a></li>
+                <li><a href="/services">Products</a></li>
 
                 <li><a href="/safety">Engineering safety</a></li>
                 <li><a href="/contact">Contact us</a></li>
@@ -129,7 +129,7 @@
                         </div>
                         <div class="email-info">
                             <span>Email Now</span>
-                            <h6>hello@automationeye.com
+                            <h6>hello@easeindustrial.com
                             </h6>
                         </div>
                     </div>
@@ -161,7 +161,7 @@
                     <div class="col-lg-12">
                         <div class="footer-top-content">
                             <div class="footer-logo">
-                                <a href="/"><img class="img-fluid" src="logo.png" alt></a>
+                                <a href="/"><img class="img-fluid" src="logo.svg" alt></a>
                             </div>
                             <div class="footer-contect">
                                 <div class="icon">
@@ -292,8 +292,7 @@
                     <div class="col-lg-12">
                         <div class="footer-btn-content">
                             <div class="copyright-area">
-                                <p>©Copyright 2024 <a href="#">Automationeye</a> | Design By <a
-                                        href="https://www.automationeye.com/">Automation eye</a></p>
+                                <p>©Copyright 2026 <a href="/">Ease Industrial</a></p>
                             </div>
                             <div class="footer-social">
                                 <ul>

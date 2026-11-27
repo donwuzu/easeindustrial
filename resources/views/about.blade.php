@@ -94,7 +94,7 @@
                         </div>
                         <div class="col-lg-6">
                             <div class="choose-right-img magnetic-item">
-                                <img class="img-fluid " src="logo.png" width="100" height="100" alt>
+                                <img class="img-fluid " src="logo.svg" width="100" height="100" alt="Ease Industrial">
                             </div>
                         </div>
                     </div>
@@ -108,7 +108,7 @@
                                     <img class="choose-vec-btm-l" src="assets/img/home-6/choose-vec-btm-l.svg" alt>
                                 </div>
                                 <div class="icon">
-                                    <img src="logo.png" width="100" height="100" alt>
+                                    <img src="logo.svg" width="100" height="100" alt="Ease Industrial">
                                 </div>
                                 <h4>Symposiums and Conferences <br>
                                     <span>Since 2021.</span></h4>
