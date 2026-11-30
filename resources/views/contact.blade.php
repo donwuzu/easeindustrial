@@ -16,7 +16,7 @@
                                     <i class="fas fa-map-marker-alt"></i>
                                 </div>
                                 <div class="info">
-                                    <p>8,Kampala Road,Industrial Area <br> Nairobi-Kenya</p>
+                                    <p>Ease Industrial Solutions Centre <br> Lavington, Nairobi - Kenya</p>
                                 </div>
                             </div>
                             <div class="single-info">
@@ -24,8 +24,7 @@
                                     <i class="fas fa-phone-alt"></i>
                                 </div>
                                 <div class="info">
-                                    <a href="tel:+254719548918">+254719548918</a>
-                                    <a href="tel:+254739509309">+254739509309</a>
+                                    <a href="tel:+254183300748">+254183300748</a>
                                 </div>
                             </div>
                             <div class="single-info">

@@ -149,7 +149,7 @@
                                 </div>
                                 <div class="content">
                                     <span>Call Any Time</span>
-                                    <h6><a href="tel: 29658718617">+254719548918</a></h6>
+                                    <h6><a href="tel:+254183300748">+254183300748</a></h6>
                                 </div>
                             </div>
                         </div>
@@ -169,7 +169,7 @@
                                 </svg>
                                 Address
                             </h4>
-                            <a href="#">8,Kampala Road,Industrial Area,Nairobi- Kenya</a>
+                            <a href="#">Ease Industrial Solutions Centre, Lavington, Nairobi - Kenya</a>
                         </div>
              
                         <div class="footer-contact">
