@@ -27,7 +27,7 @@
     <link rel="stylesheet" href="assets/css/style2.css">
 
     <title>{{ env('APP_NAME') }}</title>
-    <link rel="icon" href="{{ asset('assets/logo2.jpeg') }}" type="image/jpeg" sizes="any">
+    <link rel="icon" href="{{ asset('assets/ease-industrial-icon.png') }}" type="image/png" sizes="any">
 </head>
 
 <body class="bg-dark-5 tt-magic-cursor">
@@ -64,7 +64,7 @@
             <div class="menu-close-btn"><i class="bi bi-x-lg"></i></div>
             <div class="mobile-logo-area d-flex justify-content-start align-items-center">
                 <div class="header-logo">
-                    <a href=""><img alt="image" class="" src="{{ asset('assets/logo1.jpeg') }}" width="100" height="50" style="object-fit: cover; object-position: center"></a>
+                    <a href=""><img alt="Ease Industrial" src="{{ asset('assets/ease-industrial-icon.png') }}" width="48" height="48" style="object-fit: contain"></a>
                 </div>
             </div>
             <div class="sidebar-menu-area">
@@ -106,7 +106,7 @@
     <div class="main-container">
         <div class="sidebar-wrapper">
             <div class="header-logo">
-                <a href="/"><img alt="image" class="" src="{{ asset('assets/logo1.jpeg') }}" width="100" height="50" style="object-fit: cover; object-position: center"></a>
+                <a href="/"><img alt="Ease Industrial" src="{{ asset('assets/ease-industrial-icon.png') }}" width="48" height="48" style="object-fit: contain"></a>
             </div>
             <div class="sidebar-button mobile-menu-btn">
                 <span></span>
@@ -118,7 +118,7 @@
         <div class="main-content">
             <header class="header5 d-lg-none d-flex">
                 <div class="header-logo">
-                    <a href=""><img alt="image" class="" src="{{ asset('assets/logo1.jpeg') }}" width="100" height="50" style="object-fit: cover; object-position: center"></a>
+                    <a href=""><img alt="Ease Industrial" src="{{ asset('assets/ease-industrial-icon.png') }}" width="48" height="48" style="object-fit: contain"></a>
                 </div>
                 <div class="sidebar-button mobile-menu-btn2">
                     <span></span>
@@ -132,7 +132,7 @@
                     <div class="col-lg-12">
                         <div class="footer-top-content">
                             <div class="footer-logo">
-                                <a href="/"><img class="img-fluid" src="{{ asset('assets/logo3.jpeg') }}" width="100" height="50" style="object-fit: cover; object-position: center" alt="Ease Industrial"></a>
+                                <a href="/"><img class="img-fluid" src="{{ asset('assets/ease-industrial-logo.png') }}" width="100" alt="Ease Industrial" style="width: 100px; height: auto; object-fit: contain"></a>
                             </div>
                             <div class="footer-contect">
                                 <div class="icon">
