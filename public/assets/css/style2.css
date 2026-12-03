@@ -3406,7 +3406,7 @@ video {
 .main-container .main-content .banner-area-wrapper .banner-area .banner-title h1 {
     font-family: var(--font-saira);
     font-weight: 700;
-    font-size: 70px;
+    font-size: 60px;
     line-height: 1.4;
     letter-spacing: .03em;
     text-transform: uppercase;
@@ -3422,7 +3422,7 @@ video {
 
 @media(max-width:1399px) {
     .main-container .main-content .banner-area-wrapper .banner-area .banner-title h1 {
-        font-size: 60px
+        font-size: 50px
     }
 }
 
