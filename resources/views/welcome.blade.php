@@ -29,7 +29,7 @@
                 <div class="row">
                     <div class="col-lg-6">
                         <div class="banner-title">
-                            <h1>Bringing <br> <span>ease</span> to you.</h1>
+                            <h1>Manufacturing <br> <span>Exemplified</span></h1>
                         </div>
                         <p>We are the leading Experts in Industrial Automation, Electrical, Mechanical and
                             Instrumentation Support in Africa. With a reach of over half of the African geography, we
