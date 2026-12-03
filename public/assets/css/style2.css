@@ -3268,20 +3268,20 @@ video {
 }
 
 .main-container .main-content .banner-area-wrapper .banner-area {
-    margin-left: 280px;
+    margin-left: 60px;
     padding-top: 100px;
     position: relative
 }
 
 @media(min-width:1400px) and (max-width:1599px) {
     .main-container .main-content .banner-area-wrapper .banner-area {
-        margin-left: 220px
+        margin-left: 60px
     }
 }
 
 @media(max-width:1399px) {
     .main-container .main-content .banner-area-wrapper .banner-area {
-        margin-left: 220px
+        margin-left: 35px
     }
 }
 
@@ -3382,7 +3382,8 @@ video {
 }
 
 .main-container .main-content .banner-area-wrapper .banner-area .banner-title {
-    padding-left: 1px
+    padding-left: 1px;
+    text-align: left;
 }
 
 @media(min-width:1400px) and (max-width:1599px) {
@@ -3445,18 +3446,18 @@ video {
 }
 
 .main-container .main-content .banner-area-wrapper .banner-area .banner-content {
-    padding-left: 100px
+    padding-left: 30px
 }
 
 @media(min-width:1400px) and (max-width:1599px) {
     .main-container .main-content .banner-area-wrapper .banner-area .banner-content {
-        padding-left: 50px
+        padding-left: 30px
     }
 }
 
 @media(max-width:1399px) {
     .main-container .main-content .banner-area-wrapper .banner-area .banner-content {
-        padding-left: 50px
+        padding-left: 25px
     }
 }
 
