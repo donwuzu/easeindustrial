@@ -44,7 +44,7 @@
                         </div>
                         <div class="about-content wow animate fadeInUp" data-wow-delay="400ms"
                             data-wow-duration="1500ms">
-                            <h2>Partnerships:</h2>
+                            <h2 id="partnerships">Partnerships:</h2>
                             <p>Collaborating with government bodies and parastatals to provide impactful solutions to counties and government programs.</p>
                             <div class="devider"></div>
                             <ul class="about-feature">
@@ -110,7 +110,7 @@
                                 <div class="icon">
                                     <img src="{{ asset('assets/ease-industrial-icon.png') }}" width="100" height="100" alt="Ease Industrial" style="object-fit: contain">
                                 </div>
-                                <h4>Symposiums and Conferences <br>
+                                <h4 id="sc">Symposiums and Conferences <br>
                                     <span>Since 2021.</span></h4>
                                 <p>Engineering Symposiums:
 Hosting symposiums, competitions, and fostering a global community for engineers to connect, showcase their work, and build collaborative relationships.</p>

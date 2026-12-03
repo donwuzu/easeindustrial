@@ -64,7 +64,7 @@
             <div class="menu-close-btn"><i class="bi bi-x-lg"></i></div>
             <div class="mobile-logo-area d-flex justify-content-start align-items-center">
                 <div class="header-logo">
-                    <a href=""><img alt="Ease Industrial" src="{{ asset('assets/ease-industrial-icon.png') }}" width="48" height="48" style="object-fit: contain"></a>
+                    <a href="/"><img alt="Ease Industrial" src="{{ asset('assets/ease-industrial-icon.png') }}" width="48" height="48" style="object-fit: contain"></a>
                 </div>
             </div>
             <div class="sidebar-menu-area">
@@ -74,7 +74,7 @@
                             class=""></i>
 
                     </li>
-                    <li class="menu-item-has-children menu-item"><a href="" data-hover="About">About</a><i
+                    <li class="menu-item-has-children menu-item"><a href="/about" data-hover="About">About</a><i
                             class="bi bi-plus-lg dropdown-icon2"></i>
                         <ul class="sub-menu">
                             <li><a href="/about#innovation">Innovation Hub</a></li>
@@ -88,7 +88,7 @@
                             class="bi bi-plus-lg dropdown-icon2"></i>
                         <ul class="sub-menu">
                             <li><a href="/services#engineering">Engineering Services</a></li>
-                            <li><a href="/services#gng">Training and Development</a></li>
+                            <li><a href="/services#training">Training and Development</a></li>
                             <li><a href="/services#consult">Consultancy</a></li>
                             <li><a href="/services#repair">Industrial Repair</a></li>
 
@@ -96,7 +96,7 @@
                     </li>
                     <li class="menu-item"><a href="/services">Products</a></li>
 
-                    <li class="menu-item"><a href="/services#training">Engineering safety</a></li>
+                    <li class="menu-item"><a href="/services#safety">Engineering safety</a></li>
                     <li class="menu-item"><a href="/contact">Contact us</a></li>
                     <li class="menu-item"><a href="/careers">Careers</a></li>
                 </ul>
@@ -118,7 +118,7 @@
         <div class="main-content">
             <header class="header5 d-lg-none d-flex">
                 <div class="header-logo">
-                    <a href=""><img alt="Ease Industrial" src="{{ asset('assets/ease-industrial-icon.png') }}" width="48" height="48" style="object-fit: contain"></a>
+                    <a href="/"><img alt="Ease Industrial" src="{{ asset('assets/ease-industrial-icon.png') }}" width="48" height="48" style="object-fit: contain"></a>
                 </div>
                 <div class="sidebar-button mobile-menu-btn2">
                     <span></span>

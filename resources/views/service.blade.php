@@ -126,7 +126,7 @@
                     </div>
                 </div>
                 <div class="col-lg-12 col-md-12 col-sm-10 wow animate fadeInUp" data-wow-delay="200ms"
-                    data-wow-duration="1500ms" id="consult">
+                    data-wow-duration="1500ms" id="spares">
                     <div class="single-service-card magnetic-item">
                         <div class="icon">
                             <img src="solutions/supply.jpg" width="500" height="auto">
@@ -177,7 +177,7 @@
                             <img src="solutions/repairs.jpg" width="500" height="auto">
                         </div>
                         <div class="services-content">
-                            <h3><a href="">Spare Parts Repair and Maintenance</a></h3>
+                            <h3 id="repair"><a href="">Spare Parts Repair and Maintenance</a></h3>
                             <p> We Believe in a recyclable economy for industrial
                                 machines. A major challenge for most of our
                                 partners has been to Repair their broken machine
@@ -220,7 +220,7 @@
                     </div>
                 </div>
                 <div class="col-lg-12 col-md-12 col-sm-10 wow animate fadeInUp" data-wow-delay="200ms"
-                    data-wow-duration="1500ms" id="consult">
+                    data-wow-duration="1500ms" id="installation">
                     <div class="single-service-card magnetic-item">
                         <div class="icon">
                             <img src="solutions/upgrades.jpg" width="500" height="auto">
@@ -315,7 +315,7 @@
 
                         </div>
                         <div class="services-content">
-                            <h3><a href=""> Engineering Workplace Safety
+                            <h3 id="safety"><a href=""> Engineering Workplace Safety
                                     Consultancy and Trainings</a></h3>
                             <p> For any Manufacturing Company, Safety is a Key player to
                                 the daily running of its processes, ensuring no injuries or
@@ -417,7 +417,7 @@
                     </div>
                 </div>
                 <div class="col-lg-12 col-md-12 col-sm-10 wow animate fadeInUp" data-wow-delay="200ms"
-                    data-wow-duration="1500ms" id="consult">
+                    data-wow-duration="1500ms" id="building-systems">
                     <div class="single-service-card magnetic-item">
                         <div class="icon">
                             <img src="solutions/smartaccess.jpg" width="500" height="auto">>
